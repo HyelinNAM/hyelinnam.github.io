@@ -271,6 +271,12 @@ h2 {
   table-layout: fixed;
 }
 
+.pub-media-raised {
+  width: 25%;
+  padding: 12px 20px 28px;
+  vertical-align: middle;
+}
+
 /* Center figures in the image column (overrides the fixed 160px box) */
 .pub-table .one {
   width: 100%;
