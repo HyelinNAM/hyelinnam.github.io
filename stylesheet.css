@@ -161,19 +161,27 @@ h2 {
   display: none !important;
 }
 
-/* Intro: temporary "open to" note */
+/* Intro */
 .research-interests {
   margin: 0 0 14px;
-  padding-left: 20px;
-}
-
-.research-interests li {
-  margin-bottom: 8px;
   line-height: 1.45;
 }
 
-.research-interests li:last-child {
-  margin-bottom: 0;
+.research-interests details + details {
+  margin-top: 8px;
+}
+
+.research-interests summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.research-interests summary:hover {
+  color: #1772d0;
+}
+
+.research-interests p {
+  margin: 6px 0 0 1.1em;
 }
 
 .open-to {
